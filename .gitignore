@@ -1,0 +1,7 @@
+venv/
+project/
+.venv/
+__pycache__/
+*.pyc
+.swp
+
